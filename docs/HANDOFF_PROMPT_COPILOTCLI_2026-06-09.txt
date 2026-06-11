@@ -1,0 +1,1 @@
+C:\Users\sgmxk\Desktop\AI\repos\github\harunamitrader\AI-exterior-planner\docs\HANDOFF_COPILOTCLI_2026-06-09.md を読んで現状を把握し、まずは image-prompt の外構版 SLC 化と AI-first / fallback の明示化を進めてください。提案内容は生成AI主導、プログラムは保存・検証・整形・出力担当という方針を崩さずに実装してください。

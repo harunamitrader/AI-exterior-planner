@@ -1,0 +1,165 @@
+{
+  "case_id": "case-001",
+  "name": "駐車場拡張と雑草対策の相談",
+  "region": "関東",
+  "project_type": "renovation",
+  "created_at": "2026-05-02",
+  "inputs": {
+    "request": "inputs/request.md",
+    "photos": "inputs/photos/",
+    "site_plan": "inputs/site-plan/"
+  },
+  "confirmed": [
+    "普通車1台と軽自動車1台を停めたい",
+    "雑草管理を楽にしたい",
+    "玄関までの通路を歩きやすくしたい",
+    "ほどよい目隠しがほしい"
+  ],
+  "inferred": [
+    "低予算寄りだが見た目も整えたい",
+    "ローメンテナンス性を重視している"
+  ],
+  "needs_confirmation": [
+    "敷地寸法",
+    "道路側の勾配",
+    "水たまりの原因と排水先",
+    "隣地境界",
+    "雨水桝、汚水桝、量水器、ガスメーターの位置"
+  ],
+  "questions": {
+    "required": [
+      "駐車スペースとして使える幅と奥行きは分かりますか。",
+      "残したい玄関横の植栽はどの範囲ですか。",
+      "撤去してよい芝と花壇の範囲はどこですか。"
+    ],
+    "optional": [
+      "カーポートは必要ですか。",
+      "宅配ボックスや照明は必要ですか。"
+    ],
+    "if_known": [
+      "雨のあと水たまりが残る時間はどれくらいですか。",
+      "隣地境界のブロックやフェンスは誰の所有物か分かりますか。"
+    ]
+  },
+  "plans": [],
+  "plan_layout": {
+    "canvas": {
+      "width": 1000,
+      "height": 720
+    },
+    "site": {
+      "x": 90,
+      "y": 100,
+      "width": 600,
+      "height": 520,
+      "label": "敷地外形（仮）"
+    },
+    "road": {
+      "x": 90,
+      "y": 620,
+      "width": 600,
+      "height": 62,
+      "label": "道路"
+    },
+    "elements": [
+      {
+        "kind": "house",
+        "shape": "rect",
+        "x": 350,
+        "y": 125,
+        "width": 285,
+        "height": 215,
+        "label": "建物"
+      },
+      {
+        "kind": "entrance",
+        "shape": "rect",
+        "x": 465,
+        "y": 330,
+        "width": 62,
+        "height": 22,
+        "label": "玄関"
+      },
+      {
+        "kind": "parking",
+        "shape": "rect",
+        "x": 115,
+        "y": 430,
+        "width": 215,
+        "height": 165,
+        "label": "駐車 1",
+        "sub_label": "普通車想定",
+        "needs_confirmation": true
+      },
+      {
+        "kind": "parking",
+        "shape": "rect",
+        "x": 335,
+        "y": 430,
+        "width": 175,
+        "height": 165,
+        "label": "駐車 2",
+        "sub_label": "軽想定",
+        "needs_confirmation": true
+      },
+      {
+        "kind": "approach",
+        "shape": "rect",
+        "x": 455,
+        "y": 352,
+        "width": 80,
+        "height": 242,
+        "label": "アプローチ",
+        "sub_label": "歩きやすさ優先"
+      },
+      {
+        "kind": "garden",
+        "shape": "rect",
+        "x": 115,
+        "y": 150,
+        "width": 200,
+        "height": 250,
+        "label": "庭整理",
+        "sub_label": "防草・砂利/植栽帯",
+        "needs_confirmation": true
+      },
+      {
+        "kind": "planting",
+        "shape": "circle",
+        "cx": 560,
+        "cy": 385,
+        "r": 28,
+        "label": "既存植栽 残し"
+      },
+      {
+        "kind": "privacy",
+        "shape": "rect",
+        "x": 102,
+        "y": 112,
+        "width": 18,
+        "height": 485,
+        "label": "ほどよい目隠し",
+        "sub_label": "フェンス/植栽"
+      },
+      {
+        "kind": "gate",
+        "shape": "rect",
+        "x": 545,
+        "y": 570,
+        "width": 75,
+        "height": 34,
+        "label": "門まわり",
+        "sub_label": "宅配/照明 任意"
+      },
+      {
+        "kind": "utility",
+        "shape": "circle",
+        "cx": 640,
+        "cy": 585,
+        "r": 14,
+        "label": "桝・メーター 要確認",
+        "needs_confirmation": true
+      }
+    ]
+  }
+}

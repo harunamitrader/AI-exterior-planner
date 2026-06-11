@@ -1,0 +1,202 @@
+[
+  {
+    "id": "aodamo",
+    "name_ja": "アオダモ",
+    "type": "中高木",
+    "evergreen": false,
+    "uses": ["シンボルツリー", "ナチュラル", "雑木風"],
+    "sun": ["日向", "半日陰"],
+    "maintenance": "中",
+    "notes": "自然樹形を活かしやすい。地域や日照条件の確認が必要。"
+  },
+  {
+    "id": "iroha_momiji",
+    "name_ja": "イロハモミジ",
+    "type": "中高木",
+    "evergreen": false,
+    "uses": ["和モダン", "シンボルツリー", "季節感"],
+    "sun": ["半日陰"],
+    "maintenance": "中",
+    "notes": "西日や乾燥に注意。植栽位置の検討が必要。"
+  },
+  {
+    "id": "soyogo",
+    "name_ja": "ソヨゴ",
+    "type": "中木",
+    "evergreen": true,
+    "uses": ["シンボルツリー", "目隠し", "省管理"],
+    "sun": ["日向", "半日陰"],
+    "maintenance": "低",
+    "notes": "常緑で扱いやすいが、成長後サイズの確認が必要。"
+  },
+  {
+    "id": "shima_toneriko",
+    "name_ja": "シマトネリコ",
+    "type": "中高木",
+    "evergreen": true,
+    "uses": ["シンボルツリー", "洋風", "ナチュラル"],
+    "sun": ["日向"],
+    "maintenance": "中",
+    "notes": "成長が早い傾向があるため、剪定頻度と植栽スペースを確認する。"
+  },
+  {
+    "id": "olive",
+    "name_ja": "オリーブ",
+    "type": "中木",
+    "evergreen": true,
+    "uses": ["洋風", "シンボルツリー", "ドライガーデン"],
+    "sun": ["日向"],
+    "maintenance": "中",
+    "notes": "日当たりと排水性を確認する。寒冷地や強風環境では注意が必要。"
+  },
+  {
+    "id": "evergreen_yamaboushi",
+    "name_ja": "常緑ヤマボウシ",
+    "type": "中高木",
+    "evergreen": true,
+    "uses": ["シンボルツリー", "常緑", "ナチュラル"],
+    "sun": ["日向", "半日陰"],
+    "maintenance": "中",
+    "notes": "地域や品種により耐寒性に差があるため確認する。"
+  },
+  {
+    "id": "feijoa",
+    "name_ja": "フェイジョア",
+    "type": "中木",
+    "evergreen": true,
+    "uses": ["シンボルツリー", "目隠し", "洋風"],
+    "sun": ["日向"],
+    "maintenance": "中",
+    "notes": "花や実も楽しめる。寒冷地では地域適性を確認する。"
+  },
+  {
+    "id": "red_robin",
+    "name_ja": "レッドロビン",
+    "type": "中木",
+    "evergreen": true,
+    "uses": ["生垣", "目隠し"],
+    "sun": ["日向"],
+    "maintenance": "中",
+    "notes": "生垣利用に向くが、定期的な刈り込みが必要。"
+  },
+  {
+    "id": "mahonia_confusa",
+    "name_ja": "マホニアコンフューサ",
+    "type": "低木",
+    "evergreen": true,
+    "uses": ["和モダン", "下草", "半日陰"],
+    "sun": ["半日陰", "日陰"],
+    "maintenance": "低",
+    "notes": "半日陰にも使いやすい。植栽帯の幅を確認する。"
+  },
+  {
+    "id": "abelia",
+    "name_ja": "アベリア",
+    "type": "低木",
+    "evergreen": true,
+    "uses": ["低木", "省管理", "道路沿い"],
+    "sun": ["日向", "半日陰"],
+    "maintenance": "低",
+    "notes": "丈夫で扱いやすい。刈り込み後の形を想定して配置する。"
+  },
+  {
+    "id": "boxwood",
+    "name_ja": "ボックスウッド",
+    "type": "低木",
+    "evergreen": true,
+    "uses": ["低生垣", "洋風", "整形式"],
+    "sun": ["日向", "半日陰"],
+    "maintenance": "中",
+    "notes": "刈り込みで形を作りやすい。蒸れや病害虫に注意する。"
+  },
+  {
+    "id": "nandina",
+    "name_ja": "ナンテン",
+    "type": "低木",
+    "evergreen": true,
+    "uses": ["和風", "和モダン", "半日陰"],
+    "sun": ["日向", "半日陰"],
+    "maintenance": "低",
+    "notes": "和の雰囲気に合わせやすい。植栽密度に注意する。"
+  },
+  {
+    "id": "cordyline",
+    "name_ja": "コルジリネ",
+    "type": "下草",
+    "evergreen": true,
+    "uses": ["アクセント", "ドライガーデン", "モダン"],
+    "sun": ["日向"],
+    "maintenance": "低",
+    "notes": "色と形のアクセントに使える。寒冷地では耐寒性を確認する。"
+  },
+  {
+    "id": "phormium",
+    "name_ja": "ニューサイラン",
+    "type": "下草",
+    "evergreen": true,
+    "uses": ["アクセント", "モダン", "省管理"],
+    "sun": ["日向", "半日陰"],
+    "maintenance": "低",
+    "notes": "直線的な外構に合わせやすい。成長後の株幅を確認する。"
+  },
+  {
+    "id": "pachysandra",
+    "name_ja": "フッキソウ",
+    "type": "グランドカバー",
+    "evergreen": true,
+    "uses": ["日陰", "下草", "和モダン"],
+    "sun": ["半日陰", "日陰"],
+    "maintenance": "低",
+    "notes": "日陰のグランドカバー候補。踏圧が強い場所には注意する。"
+  },
+  {
+    "id": "ophiopogon",
+    "name_ja": "タマリュウ",
+    "type": "グランドカバー",
+    "evergreen": true,
+    "uses": ["目地", "下草", "省管理"],
+    "sun": ["日向", "半日陰"],
+    "maintenance": "低",
+    "notes": "駐車場目地や植栽帯に使いやすい。踏圧条件を確認する。"
+  },
+  {
+    "id": "liriope",
+    "name_ja": "ヤブラン",
+    "type": "下草",
+    "evergreen": true,
+    "uses": ["下草", "半日陰", "省管理"],
+    "sun": ["半日陰", "日陰"],
+    "maintenance": "低",
+    "notes": "半日陰の植栽帯に使いやすい。広がり方を確認する。"
+  },
+  {
+    "id": "carex",
+    "name_ja": "カレックス",
+    "type": "下草",
+    "evergreen": true,
+    "uses": ["ナチュラル", "グラス", "省管理"],
+    "sun": ["日向", "半日陰"],
+    "maintenance": "低",
+    "notes": "柔らかい印象を出しやすい。品種により性質が異なる。"
+  },
+  {
+    "id": "rosemary",
+    "name_ja": "ローズマリー",
+    "type": "低木",
+    "evergreen": true,
+    "uses": ["ドライガーデン", "香り", "省管理"],
+    "sun": ["日向"],
+    "maintenance": "低",
+    "notes": "乾燥気味の環境に向く。過湿や日陰は避ける。"
+  },
+  {
+    "id": "kurapia",
+    "name_ja": "クラピア",
+    "type": "グランドカバー",
+    "evergreen": false,
+    "uses": ["雑草対策", "グランドカバー"],
+    "sun": ["日向"],
+    "maintenance": "中",
+    "notes": "広い地被に使われることがある。地域、冬季状態、管理方法を確認する。"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "demolition",
+    "name_ja": "既存撤去",
+    "category": "撤去",
+    "check_points": ["撤去対象", "処分量", "重機搬入可否", "残すもの"],
+    "quantity_basis": "式",
+    "site_check_required": true,
+    "notes": "既存物の基礎や配管への干渉確認が必要。"
+  },
+  {
+    "id": "excavation_disposal",
+    "name_ja": "掘削・残土処分",
+    "category": "土工",
+    "check_points": ["掘削範囲", "残土量", "搬出経路", "高低差"],
+    "quantity_basis": "m3",
+    "site_check_required": true,
+    "notes": "高低差や搬出条件により手間が変わる。"
+  },
+  {
+    "id": "concrete_driveway",
+    "name_ja": "土間コンクリート",
+    "category": "舗装",
+    "check_points": ["面積", "勾配", "排水先", "目地", "車両重量"],
+    "quantity_basis": "m2",
+    "site_check_required": true,
+    "notes": "勾配と排水は現地確認が必要。"
+  },
+  {
+    "id": "expansion_joint",
+    "name_ja": "伸縮目地",
+    "category": "舗装",
+    "check_points": ["目地位置", "目地材", "駐車動線", "意匠"],
+    "quantity_basis": "m",
+    "site_check_required": true,
+    "notes": "土間コンクリートの割れ対策と見た目の両方を考える。"
+  },
+  {
+    "id": "gravel",
+    "name_ja": "砂利敷き",
+    "category": "舗装",
+    "check_points": ["範囲", "厚み", "見切り", "歩行頻度", "飛散対策"],
+    "quantity_basis": "m2",
+    "site_check_required": true,
+    "notes": "歩行部や駐車部では沈み込みと飛散に注意する。"
+  },
+  {
+    "id": "weed_sheet",
+    "name_ja": "防草シート",
+    "category": "雑草対策",
+    "check_points": ["範囲", "下地処理", "端部処理", "既存雑草", "固定方法"],
+    "quantity_basis": "m2",
+    "site_check_required": true,
+    "notes": "端部処理と既存雑草の処理が重要。"
+  },
+  {
+    "id": "artificial_turf",
+    "name_ja": "人工芝",
+    "category": "舗装",
+    "check_points": ["範囲", "下地", "排水", "日当たり", "利用目的"],
+    "quantity_basis": "m2",
+    "site_check_required": true,
+    "notes": "下地と排水で仕上がりと耐久性が変わる。"
+  },
+  {
+    "id": "interlocking",
+    "name_ja": "インターロッキング",
+    "category": "舗装",
+    "check_points": ["範囲", "下地", "車両乗入れ", "勾配", "色"],
+    "quantity_basis": "m2",
+    "site_check_required": true,
+    "notes": "車両が乗る場合は下地条件を確認する。"
+  },
+  {
+    "id": "tile_paving",
+    "name_ja": "タイル舗装",
+    "category": "舗装",
+    "check_points": ["範囲", "滑りにくさ", "下地", "排水", "凍結リスク"],
+    "quantity_basis": "m2",
+    "site_check_required": true,
+    "notes": "屋外向けタイルと滑りにくさを確認する。"
+  },
+  {
+    "id": "stone_paving",
+    "name_ja": "乱形石・自然石舗装",
+    "category": "舗装",
+    "check_points": ["範囲", "石種", "目地", "下地", "歩行性"],
+    "quantity_basis": "m2",
+    "site_check_required": true,
+    "notes": "意匠性が高い一方、施工手間とコストを確認する。"
+  },
+  {
+    "id": "functional_gatepost",
+    "name_ja": "機能門柱",
+    "category": "門まわり",
+    "check_points": ["設置位置", "ポスト", "表札", "照明", "インターホン"],
+    "quantity_basis": "箇所",
+    "site_check_required": true,
+    "notes": "配線、玄関動線、道路からの見え方を確認する。"
+  },
+  {
+    "id": "delivery_box",
+    "name_ja": "宅配ボックス",
+    "category": "門まわり",
+    "check_points": ["設置位置", "サイズ", "扉の向き", "雨掛かり", "動線"],
+    "quantity_basis": "箇所",
+    "site_check_required": true,
+    "notes": "開閉スペースと玄関・駐車動線との干渉を確認する。"
+  },
+  {
+    "id": "carport",
+    "name_ja": "カーポート",
+    "category": "車庫まわり",
+    "check_points": ["台数", "柱位置", "風", "積雪", "建物窓", "道路境界"],
+    "quantity_basis": "基",
+    "site_check_required": true,
+    "notes": "風、積雪、柱位置、境界、建物との干渉確認が必要。"
+  },
+  {
+    "id": "cycle_port",
+    "name_ja": "サイクルポート",
+    "category": "車庫まわり",
+    "check_points": ["台数", "設置位置", "柱位置", "雨掛かり", "動線"],
+    "quantity_basis": "基",
+    "site_check_required": true,
+    "notes": "自転車の出し入れと駐車動線の干渉を確認する。"
+  },
+  {
+    "id": "fence",
+    "name_ja": "フェンス",
+    "category": "境界・目隠し",
+    "check_points": ["高さ", "延長", "柱位置", "風当たり", "境界"],
+    "quantity_basis": "m",
+    "site_check_required": true,
+    "notes": "境界、風、既存ブロックの安全性確認が必要。"
+  },
+  {
+    "id": "block_wall",
+    "name_ja": "ブロック・化粧ブロック",
+    "category": "境界・目隠し",
+    "check_points": ["高さ", "基礎", "控え壁", "既存状態", "境界"],
+    "quantity_basis": "m2",
+    "site_check_required": true,
+    "notes": "安全性と法規に関わるため専門家確認が必要。"
+  },
+  {
+    "id": "planting",
+    "name_ja": "植栽",
+    "category": "植栽",
+    "check_points": ["日照", "土壌", "水やり", "管理頻度", "成長後サイズ"],
+    "quantity_basis": "本・株",
+    "site_check_required": true,
+    "notes": "成長後の高さ・幅と管理負荷を説明する。"
+  },
+  {
+    "id": "soil_improvement",
+    "name_ja": "客土・土壌改良",
+    "category": "植栽",
+    "check_points": ["土質", "排水", "植栽種類", "既存土", "搬入経路"],
+    "quantity_basis": "m3",
+    "site_check_required": true,
+    "notes": "植栽の生育に関わるため、既存土と排水性を確認する。"
+  },
+  {
+    "id": "lighting",
+    "name_ja": "外構照明",
+    "category": "電気",
+    "check_points": ["照らす場所", "電源", "配線経路", "器具位置", "眩しさ"],
+    "quantity_basis": "箇所",
+    "site_check_required": true,
+    "notes": "電気工事が関わる場合は有資格者確認が必要。"
+  },
+  {
+    "id": "drainage_adjustment",
+    "name_ja": "排水調整",
+    "category": "排水",
+    "check_points": ["水たまり位置", "勾配", "排水先", "桝位置", "既存配管"],
+    "quantity_basis": "式",
+    "site_check_required": true,
+    "notes": "現地の高低差と排水先確認が必須。"
+  }
+]

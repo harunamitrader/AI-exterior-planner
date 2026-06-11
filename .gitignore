@@ -1,0 +1,31 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Dependencies / build
+node_modules/
+dist/
+build/
+.next/
+.turbo/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local case data
+cases/*
+!cases/.gitkeep
+
+# Generated outputs
+outputs/
+tmp/
+*.log
+
